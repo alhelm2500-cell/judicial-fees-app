@@ -7,7 +7,7 @@
     "url": "https://judicial-fees-app.alhelm2500.workers.dev/",
     "bgColor": "#e67e22",
     "textColor": "#ffffff",
-    "pulse": true
+    "pulse": false
   },
   "secondarySlot": {
     "enabled": true,
